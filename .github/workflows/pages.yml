@@ -44,7 +44,7 @@ jobs:
       # agentprose static index: metadata + full Markdown per post, read by the one-line script.
       # Same version as the vendored bundle in static/js/ (keep the two in step).
       - name: Build agentprose index
-        run: npx --yes agentprose@0.1.6 build public --base-url "${{ steps.pages.outputs.base_url }}/" --include '^/posts/'
+        run: npx --yes agentprose@0.1.7 build public --base-url "${{ steps.pages.outputs.base_url }}/" --include '^/posts/'
 
       - name: Check search-engine blocking
         run: |
